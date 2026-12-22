@@ -12,7 +12,7 @@ Generates SEO blogs grounded in a curated 20-document knowledge base, with sourc
 - Heading-aware semantic chunking and multi-query retrieval
 - Across 19 RAG vs baseline experiments, found no significant difference in SEO score (p = 0.62)
 
-[Code]([https://github.com/ashmisharma93/SEO-Blog-Automation.git]) · [Live Demo](https://seo-blog-automation-djhzdxtpwuzr4dlxyhwsee.streamlit.app)
+[Code](https://github.com/ashmisharma93/SEO-Blog-Automation.git) · [Live Demo](https://seo-blog-automation-djhzdxtpwuzr4dlxyhwsee.streamlit.app)
 
 ### Customer Frustration Analysis
 `Python` `BERT` `PyTorch` `Streamlit`
